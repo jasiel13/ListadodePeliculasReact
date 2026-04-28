@@ -1,0 +1,21 @@
+.pelicula {
+    margin-right: 2%;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.pelicula p {
+    height: 44px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.pelicula img {
+    width: 225px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.pelicula a {
+    text-decoration: none;
+}
